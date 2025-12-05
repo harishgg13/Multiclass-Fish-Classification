@@ -24,9 +24,13 @@ This project builds an image classification model capable of identifying differe
 
 
 ├── app.py # Prediction app
+
 ├── HTML_CSS.py # UI styling script (if applicable)
+
 ├── performance.py # Model evaluation and metrics visualization
+
 ├── About.py # Project information script
+
 ├── resnet.ipynb # Model training notebook using ResNet
 
 
